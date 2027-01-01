@@ -1,10 +1,14 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.rizwaana86_web.twa",
-    "sha256_cert_fingerprints": [
-      "CB:E4:88:DF:26:4F:6B:A2:B4:35:C5:90:22:10:56:87:92:47:C8:07:76:98:1B:D8:03:52:D9:8C:D0:77:21:1A"
-    ]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.rizwaana86_web.twa",
+      "sha256_cert_fingerprints": [
+        "B9:E0:9A:8D:29:23:97:2C:21:E3:AB:FB:30:B8:39:A5:2E:3B:6C:AB:3C:DF:8D:C4:A4:C6:8B:80:86:F6:AA"
+      ]
+    }
   }
-}]
+]
