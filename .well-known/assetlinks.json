@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.rizwaana86_web.twa",
+    "sha256_cert_fingerprints": [
+      "CB:E4:88:DF:26:4F:6B:A2:B4:35:C5:90:22:10:56:87:92:47:C8:07:76:98:1B:D8:03:52:D9:8C:D0:77:21:1A"
+    ]
+  }
+}]
